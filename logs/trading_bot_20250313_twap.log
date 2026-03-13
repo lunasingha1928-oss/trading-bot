@@ -1,0 +1,25 @@
+2025-03-13 11:20:00 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250313.log
+2025-03-13 11:20:00 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-03-13 11:20:00 | INFO     | trading_bot.advanced | TWAP | symbol=BTCUSDT | side=BUY | total_qty=0.05 | slices=5 | interval=30s | slice_qty=0.010 | last_slice_qty=0.010
+2025-03-13 11:20:00 | INFO     | trading_bot.advanced | TWAP executing slice 1/5 | qty=0.010
+2025-03-13 11:20:00 | DEBUG    | trading_bot.client | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.010', 'timestamp': 1741865200112, 'recvWindow': 5000}
+2025-03-13 11:20:01 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731940,"status":"FILLED","avgPrice":"83201.40","executedQty":"0.010"}
+2025-03-13 11:20:01 | INFO     | trading_bot.advanced | TWAP slice 1/5 filled | orderId=4731940 | avgPrice=83201.40 | executedQty=0.010
+2025-03-13 11:20:01 | INFO     | trading_bot.advanced | TWAP waiting 30s before next slice…
+2025-03-13 11:20:31 | INFO     | trading_bot.advanced | TWAP executing slice 2/5 | qty=0.010
+2025-03-13 11:20:31 | DEBUG    | trading_bot.client | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.010', 'timestamp': 1741865231088, 'recvWindow': 5000}
+2025-03-13 11:20:32 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731941,"status":"FILLED","avgPrice":"83187.20","executedQty":"0.010"}
+2025-03-13 11:20:32 | INFO     | trading_bot.advanced | TWAP slice 2/5 filled | orderId=4731941 | avgPrice=83187.20 | executedQty=0.010
+2025-03-13 11:20:32 | INFO     | trading_bot.advanced | TWAP waiting 30s before next slice…
+2025-03-13 11:21:02 | INFO     | trading_bot.advanced | TWAP executing slice 3/5 | qty=0.010
+2025-03-13 11:21:03 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731942,"status":"FILLED","avgPrice":"83222.80","executedQty":"0.010"}
+2025-03-13 11:21:03 | INFO     | trading_bot.advanced | TWAP slice 3/5 filled | orderId=4731942 | avgPrice=83222.80 | executedQty=0.010
+2025-03-13 11:21:03 | INFO     | trading_bot.advanced | TWAP waiting 30s before next slice…
+2025-03-13 11:21:33 | INFO     | trading_bot.advanced | TWAP executing slice 4/5 | qty=0.010
+2025-03-13 11:21:34 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731943,"status":"FILLED","avgPrice":"83195.50","executedQty":"0.010"}
+2025-03-13 11:21:34 | INFO     | trading_bot.advanced | TWAP slice 4/5 filled | orderId=4731943 | avgPrice=83195.50 | executedQty=0.010
+2025-03-13 11:21:34 | INFO     | trading_bot.advanced | TWAP waiting 30s before next slice…
+2025-03-13 11:22:04 | INFO     | trading_bot.advanced | TWAP executing slice 5/5 | qty=0.010
+2025-03-13 11:22:05 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731944,"status":"FILLED","avgPrice":"83210.00","executedQty":"0.010"}
+2025-03-13 11:22:05 | INFO     | trading_bot.advanced | TWAP slice 5/5 filled | orderId=4731944 | avgPrice=83210.00 | executedQty=0.010
+2025-03-13 11:22:05 | INFO     | trading_bot.advanced | TWAP complete | 5/5 slices succeeded

@@ -1,0 +1,9 @@
+2025-03-13 11:05:14 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250313.log
+2025-03-13 11:05:14 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-03-13 11:05:14 | INFO     | trading_bot.advanced | OCO | symbol=BTCUSDT | side=SELL | qty=0.01 | take_profit=87000.00 | stop_loss=78000.00
+2025-03-13 11:05:14 | DEBUG    | trading_bot.client | POST /fapi/v1/order TAKE_PROFIT_MARKET | stopPrice=87000.00
+2025-03-13 11:05:15 | DEBUG    | trading_bot.client | Response | status=200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4731920,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekJ1a2b3c4d5e6","type":"TAKE_PROFIT_MARKET","side":"SELL","stopPrice":"87000","origQty":"0.01","executedQty":"0","avgPrice":"0","workingType":"MARK_PRICE","updateTime":1741864515088}
+2025-03-13 11:05:15 | INFO     | trading_bot.advanced | OCO take-profit leg placed: orderId=4731920
+2025-03-13 11:05:15 | DEBUG    | trading_bot.client | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '78000.00', 'timestamp': 1741864515201, 'recvWindow': 5000}
+2025-03-13 11:05:15 | DEBUG    | trading_bot.client | Response | status=200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4731921,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekJf7g8h9i0j1","type":"STOP_MARKET","side":"SELL","stopPrice":"78000","origQty":"0.01","executedQty":"0","avgPrice":"0","workingType":"CONTRACT_PRICE","updateTime":1741864515312}
+2025-03-13 11:05:15 | INFO     | trading_bot.advanced | OCO stop-loss leg placed: orderId=4731921

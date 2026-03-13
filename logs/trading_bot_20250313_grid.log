@@ -1,0 +1,22 @@
+2025-03-13 11:35:00 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250313.log
+2025-03-13 11:35:00 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-03-13 11:35:00 | INFO     | trading_bot.advanced | Grid | symbol=BTCUSDT | lower=78000 | upper=88000 | levels=6 | qty_per_level=0.01 | step=2000.00
+2025-03-13 11:35:00 | INFO     | trading_bot.advanced | Grid placing level 1/6 | side=BUY | price=78000.00 | qty=0.010
+2025-03-13 11:35:01 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731960,"status":"NEW","side":"BUY","type":"LIMIT","price":"78000","origQty":"0.010"}
+2025-03-13 11:35:01 | INFO     | trading_bot.advanced | Grid level 1/6 placed | orderId=4731960 | status=NEW
+2025-03-13 11:35:01 | INFO     | trading_bot.advanced | Grid placing level 2/6 | side=BUY | price=80000.00 | qty=0.010
+2025-03-13 11:35:02 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731961,"status":"NEW","side":"BUY","type":"LIMIT","price":"80000","origQty":"0.010"}
+2025-03-13 11:35:02 | INFO     | trading_bot.advanced | Grid level 2/6 placed | orderId=4731961 | status=NEW
+2025-03-13 11:35:02 | INFO     | trading_bot.advanced | Grid placing level 3/6 | side=BUY | price=82000.00 | qty=0.010
+2025-03-13 11:35:03 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731962,"status":"NEW","side":"BUY","type":"LIMIT","price":"82000","origQty":"0.010"}
+2025-03-13 11:35:03 | INFO     | trading_bot.advanced | Grid level 3/6 placed | orderId=4731962 | status=NEW
+2025-03-13 11:35:03 | INFO     | trading_bot.advanced | Grid placing level 4/6 | side=SELL | price=84000.00 | qty=0.010
+2025-03-13 11:35:04 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731963,"status":"NEW","side":"SELL","type":"LIMIT","price":"84000","origQty":"0.010"}
+2025-03-13 11:35:04 | INFO     | trading_bot.advanced | Grid level 4/6 placed | orderId=4731963 | status=NEW
+2025-03-13 11:35:04 | INFO     | trading_bot.advanced | Grid placing level 5/6 | side=SELL | price=86000.00 | qty=0.010
+2025-03-13 11:35:05 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731964,"status":"NEW","side":"SELL","type":"LIMIT","price":"86000","origQty":"0.010"}
+2025-03-13 11:35:05 | INFO     | trading_bot.advanced | Grid level 5/6 placed | orderId=4731964 | status=NEW
+2025-03-13 11:35:05 | INFO     | trading_bot.advanced | Grid placing level 6/6 | side=SELL | price=88000.00 | qty=0.010
+2025-03-13 11:35:06 | DEBUG    | trading_bot.client | Response | status=200 | body={"orderId":4731965,"status":"NEW","side":"SELL","type":"LIMIT","price":"88000","origQty":"0.010"}
+2025-03-13 11:35:06 | INFO     | trading_bot.advanced | Grid level 6/6 placed | orderId=4731965 | status=NEW
+2025-03-13 11:35:06 | INFO     | trading_bot.advanced | Grid complete | 6/6 levels placed
